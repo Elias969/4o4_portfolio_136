@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Coletivo - Turma</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">Portfólio<span>Coletivo</span></a>
+      <nav class="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#quem-somos">Quem Somos</a>
+        <a href="#docentes">Corpo Docente</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#talentos">Talentos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. HOME -->
+  <section id="home" class="section hero-section">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="badge">Turma de Desenvolvimento</span>
+        <h1 id="hero-title">Construindo o futuro da tecnologia juntos.</h1>
+        <p id="hero-slogan">Uma vitrine de talentos, projetos e aprendizado contínuo.</p>
+        <a href="#talentos" class="btn btn-primary">Conhecer Talentos</a>
+      </div>
+
+      <!-- 1.2 Indicadores Gerais (Para o Front Jr. preencher/ajustar) -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>25</h3>
+          <p>Alunos</p>
+        </div>
+        <div class="stat-card">
+          <h3>10+</h3>
+          <p>Projetos</p>
+        </div>
+        <div class="stat-card">
+          <h3>500+</h3>
+          <p>Horas de Código</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. QUEM SOMOS -->
+  <section id="quem-somos" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Quem Somos</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Nossa História & Propósito</h3>
+          <p id="about-history">Carregando história do grupo...</p>
+        </div>
+        <div class="about-card">
+          <h3>Manifesto da Turma</h3>
+          <p id="about-manifesto">Carregando manifesto...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CORPO DOCENTE (Para o Front Jr.) -->
+  <section id="docentes" class="section">
+    <div class="container">
+      <h2 class="section-title">Corpo Docente</h2>
+      <div class="docentes-grid" id="docentes-container">
+        <!-- Estrutura estática de exemplo -->
+        <div class="teacher-card">
+          <div class="teacher-avatar"></div>
+          <h3>Instrutor Principal</h3>
+          <p class="role">Líder Técnico & Professor</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ROADMAP & MATRIZ CURRICULAR (Para o Front Jr.) -->
+  <section id="roadmap" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Roadmap do Curso</h2>
+      <div class="roadmap-timeline" id="roadmap-container">
+        <div class="roadmap-item">
+          <span class="module-number">Módulo 1</span>
+          <h4>Fundamentos de Desenvolvimento & UX</h4>
+        </div>
+        <div class="roadmap-item">
+          <span class="module-number">Módulo 2</span>
+          <h4>Frontend & Arquitetura de Software</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. TALENTOS (SEÇÃO PRINCIPAL) -->
+  <section id="talentos" class="section">
+    <div class="container">
+      <h2 class="section-title">Nossos Talentos</h2>
+
+      <!-- 5.1 Filtros por Especialidade -->
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="uiux">UI/UX</button>
+        <button class="filter-btn" data-filter="data">Data</button>
+      </div>
+
+      <!-- 5.2 Grid de Estudantes -->
+      <div class="students-grid" id="students-grid">
+        <!-- Renderizado dinamicamente pelo main.js -->
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Portfólio Coletivo da Turma. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
