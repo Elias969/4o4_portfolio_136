@@ -1,364 +1,230 @@
 /* ==========================================================================
-   IDENTIDADE VISUAL: SERASA EXPERIAN
-   Cores Principais: Magenta Serasa (#E6007E) & Azul Serasa (#002B66)
+   REGRAS DE ESTILO E CORES (SERASA EXPERIAN)
    ========================================================================== */
 
+/* VARIÁVEIS DE CORES - Se quiser mudar uma cor no site todo, mude aqui */
 :root {
-  /* Cores de Marca Serasa Experian */
-  --primary-color: #E6007E;       /* Rosa Magenta / Destaque principal */
-  --primary-hover: #C4006B;       /* Magenta Hover */
-  --secondary-color: #002B66;     /* Azul Escuro Serasa / Estrutural */
-  --secondary-hover: #001F4D;     /* Azul Escuro Hover */
-  
-  /* Fundos e Interface (White/Clean) */
-  --bg-color: #F8F9FA;            /* Fundo da Página (Cinza Ultra Claro) */
-  --bg-alt: #FFFFFF;               /* Fundo de Seção Alternada */
-  --card-bg: #FFFFFF;              /* Fundo de Cards */
-  --card-border: #E2E8F0;          /* Borda Suave */
-  
-  /* Tipografia */
-  --text-main: #1E293B;           /* Grafite Escuro */
-  --text-muted: #64748B;          /* Cinza Secundário */
-  --text-light: #FFFFFF;          /* Texto Branco */
-  
-  /* Componentes & Sombras */
-  --border-radius: 10px;
-  --box-shadow: 0 4px 15px rgba(0, 43, 102, 0.06);
-  --box-shadow-hover: 0 10px 25px rgba(230, 0, 126, 0.18);
-  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --azul-serasa: #002B66;     /* Azul Escuro da Serasa para títulos e topo */
+  --magenta-serasa: #E6007E;  /* Rosa/Magenta para botões e destaques */
+  --fundo-pagina: #F8F9FA;    /* Cor de fundo principal (Cinza ultra claro) */
+  --fundo-card: #FFFFFF;      /* Cor de fundo dos cards (Branco puro) */
+  --cor-texto: #1E293B;       /* Cor do texto principal (Grafite) */
+  --cor-cinza: #64748B;       /* Cor de textos secundários */
 }
 
+/* ZERAR MARGENS PADRÃO DO NAVEGADOR */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: Arial, sans-serif; /* Fonte simples e legível */
 }
 
+/* ESTILO GERAL DO CORPO DA PÁGINA */
 body {
-  background-color: var(--bg-color);
-  color: var(--text-main);
+  background-color: var(--fundo-pagina);
+  color: var(--cor-texto);
   line-height: 1.6;
 }
 
+/* LIMITADOR DE LARGURA (Para o site não espalhar demais em telas grandes) */
 .container {
-  max-width: 1200px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
+/* ESPAÇAMENTO PADRÃO DAS SEÇÕES */
 .section {
-  padding: 80px 0;
+  padding: 60px 0;
 }
 
+/* COR DE FUNDO ALTERNADA PARA DESTACAR SEÇÕES */
 .bg-alt {
-  background-color: var(--bg-alt);
-  border-top: 1px solid var(--card-border);
-  border-bottom: 1px solid var(--card-border);
+  background-color: #FFFFFF;
+  border-top: 1px solid #E2E8F0;
+  border-bottom: 1px solid #E2E8F0;
 }
 
-/* TÍTULOS COM A BARRA MAGENTA DA SERASA */
+/* ESTILO DOS TÍTULOS DE CADA SEÇÃO */
 .section-title {
-  font-size: 2.2rem;
-  font-weight: 700;
   text-align: center;
-  color: var(--secondary-color);
-  margin-bottom: 40px;
-  position: relative;
+  color: var(--azul-serasa);
+  font-size: 2rem;
+  margin-bottom: 30px;
 }
 
+/* LINHA MAGENTA EMBAIXO DE CADA TÍTULO */
 .section-title::after {
   content: '';
   display: block;
   width: 50px;
   height: 4px;
-  background-color: var(--primary-color);
-  margin: 10px auto 0;
+  background-color: var(--magenta-serasa);
+  margin: 8px auto 0;
   border-radius: 2px;
 }
 
-/* HEADER (Azul Escuro Serasa) */
+/* ==========================================================================
+   TOPO DO SITE (HEADER)
+   ========================================================================== */
 .header {
-  background-color: var(--secondary-color);
-  position: fixed;
+  background-color: var(--azul-serasa);
+  position: fixed; /* Deixa o topo fixo ao rolar a página */
   top: 0;
   width: 100%;
   z-index: 100;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
 }
 
 .nav-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 70px;
+  height: 60px;
 }
 
 .logo {
-  font-weight: 700;
-  font-size: 1.3rem;
-  color: var(--text-light);
+  color: white;
   text-decoration: none;
-  letter-spacing: -0.5px;
+  font-size: 1.2rem;
+  font-weight: bold;
 }
 
 .logo span {
-  color: var(--primary-color);
-  font-weight: 800;
+  color: var(--magenta-serasa);
 }
 
 .nav-menu a {
-  color: #CBD5E1;
+  color: white;
   text-decoration: none;
-  margin-left: 24px;
-  font-size: 0.95rem;
-  font-weight: 500;
-  transition: var(--transition);
+  margin-left: 15px;
+  font-size: 0.9rem;
 }
 
 .nav-menu a:hover {
-  color: var(--primary-color);
+  color: var(--magenta-serasa); /* Fica magenta ao passar o mouse */
 }
 
-/* HERO SECTION (Gradiente Azul Serasa + Linha Magenta) */
+/* ==========================================================================
+   CAPA DO SITE (HERO)
+   ========================================================================== */
 .hero-section {
-  padding-top: 150px;
-  background: linear-gradient(135deg, #002B66 0%, #001533 100%);
-  color: var(--text-light);
-  border-bottom: 4px solid var(--primary-color);
-}
-
-.hero-content {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  background-color: var(--azul-serasa);
+  color: white;
+  padding: 120px 0 60px 0;
   text-align: center;
+  border-bottom: 4px solid var(--magenta-serasa);
 }
 
 .badge {
-  background-color: rgba(230, 0, 126, 0.15);
+  background-color: rgba(230, 0, 126, 0.2);
   color: #FF66B2;
-  border: 1px solid rgba(230, 0, 126, 0.3);
-  padding: 6px 16px;
-  border-radius: 20px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
 }
 
-.hero-text h1 {
-  font-size: 3.2rem;
-  font-weight: 800;
-  margin: 20px 0 15px;
-  line-height: 1.2;
-}
-
-.hero-text p {
-  font-size: 1.2rem;
-  color: #94A3B8;
-  max-width: 650px;
-  margin: 0 auto 30px;
-}
-
-.stats-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-  width: 100%;
-  margin-top: 50px;
-}
-
-.stat-card {
-  background-color: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  padding: 25px 20px;
-  border-radius: var(--border-radius);
-  text-align: center;
-  backdrop-filter: blur(5px);
-}
-
-.stat-card h3 {
+.hero-content h1 {
   font-size: 2.5rem;
-  font-weight: 800;
-  color: var(--primary-color);
+  margin: 15px 0;
 }
 
-.stat-card p {
-  color: #E2E8F0;
-  font-size: 0.95rem;
-  font-weight: 500;
+.hero-content p {
+  color: #CBD5E1;
+  margin-bottom: 25px;
 }
 
-/* BOTÕES MAGENTA SERASA */
+/* BOTÃO MAGENTA */
 .btn {
-  display: inline-block;
-  padding: 14px 32px;
-  border-radius: 30px;
+  background-color: var(--magenta-serasa);
+  color: white;
+  padding: 12px 25px;
   text-decoration: none;
-  font-weight: 600;
-  font-size: 1rem;
-  transition: var(--transition);
-  box-shadow: 0 4px 12px rgba(230, 0, 126, 0.3);
+  border-radius: 25px;
+  font-weight: bold;
+  display: inline-block;
 }
 
-.btn-primary {
-  background-color: var(--primary-color);
-  color: var(--text-light);
+.btn:hover {
+  background-color: #C4006B; /* Cor um pouco mais escura ao passar o mouse */
 }
 
-.btn-primary:hover {
-  background-color: var(--primary-hover);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(230, 0, 126, 0.45);
+/* ==========================================================================
+   ESTILO DOS CARDS E GRID (ORGANIZAÇÃO EM COLUNAS)
+   ========================================================================== */
+/* GRID: Organiza os cards automaticamente lado a lado */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px; /* Espaço entre os cards */
 }
 
-/* FILTROS DE ESPECIALIDADE */
+/* CARD PADRÃO PARA TUDO NO SITE */
+.card {
+  background-color: var(--fundo-card);
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #E2E8F0;
+  border-top: 4px solid var(--azul-serasa); /* Borda azul no topo do card */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.card:hover {
+  border-top-color: var(--magenta-serasa); /* Borda fica magenta no hover */
+}
+
+.card h3 {
+  color: var(--azul-serasa);
+  margin-bottom: 8px;
+}
+
+/* SUBTÍTULOS DENTRO DO CARD */
+.sub-title {
+  color: var(--magenta-serasa);
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* FOTO DE PERFIL DOS CARDS */
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%; /* Faz a imagem ficar redonda */
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* ==========================================================================
+   FILTROS E RODAPÉ
+   ========================================================================== */
 .filter-container {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 45px;
-  flex-wrap: wrap;
+  text-align: center;
+  margin-bottom: 30px;
 }
 
 .filter-btn {
-  background-color: var(--card-bg);
-  color: var(--secondary-color);
-  border: 1px solid var(--card-border);
-  padding: 10px 22px;
-  border-radius: 25px;
-  font-weight: 600;
-  font-size: 0.9rem;
+  background-color: white;
+  border: 1px solid #CBD5E1;
+  padding: 8px 18px;
+  border-radius: 20px;
   cursor: pointer;
-  transition: var(--transition);
-  box-shadow: var(--box-shadow);
+  margin: 0 4px;
 }
 
 .filter-btn.active, .filter-btn:hover {
-  background-color: var(--primary-color);
-  color: var(--text-light);
-  border-color: var(--primary-color);
-  box-shadow: 0 4px 12px rgba(230, 0, 126, 0.25);
+  background-color: var(--magenta-serasa);
+  color: white;
+  border-color: var(--magenta-serasa);
 }
 
-/* CARDS DE TALENTOS (Clean com detalhes Azul & Magenta) */
-.students-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 25px;
-}
-
-.student-card {
-  background-color: var(--card-bg);
-  border-radius: var(--border-radius);
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  transition: var(--transition);
-  border: 1px solid var(--card-border);
-  box-shadow: var(--box-shadow);
-  position: relative;
-  overflow: hidden;
-}
-
-/* Detalhe superior do card */
-.student-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 4px;
-  background-color: var(--secondary-color);
-  transition: var(--transition);
-}
-
-.student-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--box-shadow-hover);
-  border-color: rgba(230, 0, 126, 0.3);
-}
-
-.student-card:hover::before {
-  background-color: var(--primary-color);
-}
-
-.student-avatar {
-  width: 85px;
-  height: 85px;
-  border-radius: 50%;
-  object-fit: cover;
-  margin-bottom: 16px;
-  border: 3px solid #F1F5F9;
-  background-color: #E2E8F0;
-}
-
-.student-name {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--secondary-color);
-  margin-bottom: 4px;
-}
-
-.student-role {
-  font-size: 0.8rem;
-  color: var(--primary-color);
-  text-transform: uppercase;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-  margin-bottom: 12px;
-}
-
-.student-bio {
-  font-size: 0.9rem;
-  color: var(--text-muted);
-  margin-bottom: 18px;
-  flex-grow: 1;
-  line-height: 1.5;
-}
-
-.student-skills {
-  display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
-  margin-bottom: 20px;
-}
-
-.skill-tag {
-  background-color: #F1F5F9;
-  color: var(--secondary-color);
-  font-size: 0.75rem;
-  font-weight: 600;
-  padding: 4px 10px;
-  border-radius: 6px;
-}
-
-.student-links {
-  display: flex;
-  gap: 12px;
-  padding-top: 15px;
-  border-top: 1px solid #F1F5F9;
-}
-
-.student-links a {
-  color: var(--secondary-color);
-  font-size: 0.85rem;
-  font-weight: 600;
-  text-decoration: none;
-  transition: var(--transition);
-}
-
-.student-links a:hover {
-  color: var(--primary-color);
-}
-
-/* FOOTER (Azul Serasa + Linha Magenta Superior) */
 .footer {
-  background-color: var(--secondary-color);
-  color: #94A3B8;
+  background-color: var(--azul-serasa);
+  color: white;
   text-align: center;
-  padding: 35px 0;
-  font-size: 0.9rem;
-  border-top: 3px solid var(--primary-color);
+  padding: 20px 0;
+  font-size: 0.85rem;
+  border-top: 3px solid var(--magenta-serasa);
 }

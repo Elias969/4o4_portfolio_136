@@ -1,135 +1,159 @@
+<!-- Dizer ao navegador que este é um documento HTML moderno -->
 <!DOCTYPE html>
+<!-- Definir o idioma da página como Português do Brasil -->
 <html lang="pt-BR">
 <head>
+  <!-- Permitir acentos e caracteres especiais como ç, á, é -->
   <meta charset="UTF-8">
+  <!-- Garantir que o site fique responsivo e bonito no celular -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfólio Coletivo - Turma</title>
+  <!-- Título que aparece na aba do navegador -->
+  <title>Portfólio da Turma</title>
+  <!-- Conectar este arquivo HTML com o arquivo de estilo CSS -->
   <link rel="stylesheet" href="css/style.css">
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- NAVEGAÇÃO -->
+  <!-- ========================================== -->
+  <!-- BARRA DE NAVEGAÇÃO (HEADER / TOPO DO SITE) -->
+  <!-- ========================================== -->
   <header class="header">
     <div class="container nav-container">
-      <a href="#" class="logo">Portfólio<span>Coletivo</span></a>
+      <!-- Logo do site -->
+      <a href="#" class="logo">Portfólio<span>Turma</span></a>
+      <!-- Links para rolar a página até a seção correta -->
       <nav class="nav-menu">
-        <a href="#home">Home</a>
         <a href="#quem-somos">Quem Somos</a>
-        <a href="#docentes">Corpo Docente</a>
-        <a href="#roadmap">Roadmap</a>
-        <a href="#talentos">Talentos</a>
+        <a href="#docentes">Professores</a>
+        <a href="#roadmap">Módulos</a>
+        <a href="#talentos">Alunos</a>
       </nav>
     </div>
   </header>
 
-  <!-- 1. HOME -->
-  <section id="home" class="section hero-section">
+  <!-- ========================================== -->
+  <!-- 1. SEÇÃO PRINCIPAL (HERO / CAPA DO SITE)   -->
+  <!-- ========================================== -->
+  <section class="hero-section">
     <div class="container hero-content">
-      <div class="hero-text">
-        <span class="badge">Turma de Desenvolvimento</span>
-        <h1 id="hero-title">Construindo o futuro da tecnologia juntos.</h1>
-        <p id="hero-slogan">Uma vitrine de talentos, projetos e aprendizado contínuo.</p>
-        <a href="#talentos" class="btn btn-primary">Conhecer Talentos</a>
-      </div>
-
-      <!-- 1.2 Indicadores Gerais (Para o Front Jr. preencher/ajustar) -->
-      <div class="stats-grid">
-        <div class="stat-card">
-          <h3>25</h3>
-          <p>Alunos</p>
-        </div>
-        <div class="stat-card">
-          <h3>10+</h3>
-          <p>Projetos</p>
-        </div>
-        <div class="stat-card">
-          <h3>500+</h3>
-          <p>Horas de Código</p>
-        </div>
-      </div>
+      <!-- Etiqueta superior -->
+      <span class="badge">Turma de Tecnologia</span>
+      <!-- Título Grande da Capa -->
+      <h1>Construindo o Futuro da Tecnologia</h1>
+      <!-- Subtítulo da Capa -->
+      <p>Conheça os talentos, projetos e a trajetória do nosso grupo.</p>
+      <!-- Botão que leva até a lista de alunos -->
+      <a href="#talentos" class="btn">Ver Alunos</a>
     </div>
   </section>
 
-  <!-- 2. QUEM SOMOS -->
-  <section id="quem-somos" class="section bg-alt">
+  <!-- ========================================== -->
+  <!-- 2. SEÇÃO QUEM SOMOS                        -->
+  <!-- ========================================== -->
+  <section id="quem-somos" class="section">
     <div class="container">
+      <!-- Título da Seção -->
       <h2 class="section-title">Quem Somos</h2>
-      <div class="about-grid">
-        <div class="about-card">
-          <h3>Nossa História & Propósito</h3>
-          <p id="about-history">Carregando história do grupo...</p>
-        </div>
-        <div class="about-card">
-          <h3>Manifesto da Turma</h3>
-          <p id="about-manifesto">Carregando manifesto...</p>
-        </div>
+      
+      <!-- Caixa com o texto sobre a turma -->
+      <div class="card">
+        <h3>Nossa História & Propósito</h3>
+        <!-- [PESSOA DE CONTEÚDO: Mude o texto abaixo] -->
+        <p>Somos uma turma dedicada a aprender desenvolvimento de software. Nosso objetivo é criar soluções modernas e impactantes.</p>
       </div>
     </div>
   </section>
 
-  <!-- 3. CORPO DOCENTE (Para o Front Jr.) -->
-  <section id="docentes" class="section">
+  <!-- ========================================== -->
+  <!-- 3. SEÇÃO CORPO DOCENTE (PROFESSORES)       -->
+  <!-- ========================================== -->
+  <section id="docentes" class="section bg-alt">
     <div class="container">
       <h2 class="section-title">Corpo Docente</h2>
-      <div class="docentes-grid" id="docentes-container">
-        <!-- Estrutura estática de exemplo -->
-        <div class="teacher-card">
-          <div class="teacher-avatar"></div>
-          <h3>Instrutor Principal</h3>
-          <p class="role">Líder Técnico & Professor</p>
+
+      <!-- Container onde ficam os cards dos professores -->
+      <div class="grid">
+
+        <!-- ===== INÍCIO CARD PROFESSOR 1 ===== -->
+        <div class="card teacher-card">
+          <!-- Foto do professor (adicione a foto na pasta assets/images/) -->
+          <img src="assets/images/elias.jpeg" alt="Foto do Professor" class="avatar">
+          <!-- Nome do Professor -->
+          <h3>Professor Principal</h3>
+          <!-- Cargo do Professor -->
+          <span class="sub-title">Instrutor de Front-end</span>
+          <!-- Descrição do Professor -->
+          <p>Especialista em React, JavaScript e Arquitetura Web.</p>
         </div>
+        <!-- ===== FIM CARD PROFESSOR 1 ===== -->
+
+        <!-- [PARA ADICIONAR UM NOVO PROFESSOR: Copie o bloco "CARD PROFESSOR 1" acima e cole aqui embaixo] -->
+
       </div>
     </div>
   </section>
 
-  <!-- 4. ROADMAP & MATRIZ CURRICULAR (Para o Front Jr.) -->
-  <section id="roadmap" class="section bg-alt">
+  <!-- ========================================== -->
+  <!-- 4. SEÇÃO ROADMAP (MÓDULOS DO CURSO)        -->
+  <!-- ========================================== -->
+  <section id="roadmap" class="section">
     <div class="container">
-      <h2 class="section-title">Roadmap do Curso</h2>
-      <div class="roadmap-timeline" id="roadmap-container">
-        <div class="roadmap-item">
-          <span class="module-number">Módulo 1</span>
-          <h4>Fundamentos de Desenvolvimento & UX</h4>
+      <h2 class="section-title">Módulos do Curso</h2>
+
+      <!-- Container onde ficam os cards dos módulos -->
+      <div class="grid">
+
+        <!-- ===== INÍCIO CARD MÓDULO 1 ===== -->
+        <div class="card module-card">
+          <span class="sub-title">Módulo 01</span>
+          <h3>Fundamentos Web & UX</h3>
+          <p>Aprenda a estrutura do HTML, estilização com CSS moderno e prototipagem no Figma.</p>
         </div>
-        <div class="roadmap-item">
-          <span class="module-number">Módulo 2</span>
-          <h4>Frontend & Arquitetura de Software</h4>
+        <!-- ===== FIM CARD MÓDULO 1 ===== -->
+
+        <!-- ===== INÍCIO CARD MÓDULO 2 ===== -->
+        <div class="card module-card">
+          <span class="sub-title">Módulo 02</span>
+          <h3>JavaScript & Lógica</h3>
+          <p>Domine a lógica de programação e crie páginas interativas e dinâmicas.</p>
         </div>
+        <!-- ===== FIM CARD MÓDULO 2 ===== -->
+
+        <!-- [PARA ADICIONAR UM NOVO MÓDULO: Copie o bloco de um módulo acima e cole aqui embaixo] -->
+
       </div>
     </div>
   </section>
 
-  <!-- 5. TALENTOS (SEÇÃO PRINCIPAL) -->
-  <section id="talentos" class="section">
+  <!-- ========================================== -->
+  <!-- 5. SEÇÃO TALENTOS (LISTA DOS 25 ALUNOS)    -->
+  <!-- ========================================== -->
+  <section id="talentos" class="section bg-alt">
     <div class="container">
       <h2 class="section-title">Nossos Talentos</h2>
 
-      <!-- 5.1 Filtros por Especialidade -->
+      <!-- Botões de Filtro -->
       <div class="filter-container">
-        <button class="filter-btn active" data-filter="all">Todos</button>
-        <button class="filter-btn" data-filter="frontend">Frontend</button>
-        <button class="filter-btn" data-filter="backend">Backend</button>
-        <button class="filter-btn" data-filter="uiux">UI/UX</button>
-        <button class="filter-btn" data-filter="data">Data</button>
+        <button class="filter-btn active" onclick="filtrarAlunos('todos')">Todos</button>
+        <button class="filter-btn" onclick="filtrarAlunos('frontend')">Frontend</button>
+        <button class="filter-btn" onclick="filtrarAlunos('backend')">Backend</button>
       </div>
 
-      <!-- 5.2 Grid de Estudantes -->
-      <div class="students-grid" id="students-grid">
-        <!-- Renderizado dinamicamente pelo main.js -->
+      <!-- Área onde os cards dos alunos são carregados dinamicamente pelo arquivo main.js -->
+      <div class="grid" id="lista-alunos">
+        <!-- O JavaScript vai inserir os alunos aqui dentro automaticamente -->
       </div>
     </div>
   </section>
 
+  <!-- RODAPÉ DO SITE -->
   <footer class="footer">
     <div class="container">
       <p>&copy; 2026 Portfólio Coletivo da Turma. Todos os direitos reservados.</p>
     </div>
   </footer>
 
+  <!-- Conectar o arquivo JavaScript que faz os filtros e carrega os alunos -->
   <script src="js/main.js"></script>
 </body>
 </html>
